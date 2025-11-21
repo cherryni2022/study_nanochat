@@ -40,6 +40,8 @@ def norm(x):
 
 def apply_rotary_emb(x, cos, sin):
     assert x.ndim == 4  # multihead attention
+    # x shape [B, T, H, D]
+    # cos, sin shape [1, T, 1, D/2]
     d = x.shape[3] // 2
     x1, x2 = x[..., :d], x[..., d:] # split up last time into two halves
     y1 = x1 * cos + x2 * sin # rotate pairs of dims
@@ -155,6 +157,11 @@ class GPT(nn.Module):
         self.register_buffer("sin", sin, persistent=False)
 
     def init_weights(self):
+        # 初始化动机说明：
+        # - 残差分支输出投影权重置零，使网络从“近似恒等映射”起步，深层更稳；
+        # - 线性层采用受控方差的正态初始化，扩张层保持输出方差≈1，压缩层进一步收敛；
+        # - 输出层 lm_head 置零，让初始 logits 近似均匀，避免早期过度自信导致梯度不稳；
+        # - 词嵌入与 RoPE 缓存在 CUDA 上使用 bfloat16 降低显存与带宽，提高训练/推理效率。
         self.apply(self._init_weights)
         # zero out classifier weights
         torch.nn.init.zeros_(self.lm_head.weight)
@@ -165,6 +172,7 @@ class GPT(nn.Module):
         # init the rotary embeddings
         head_dim = self.config.n_embd // self.config.n_head
         cos, sin = self._precompute_rotary_embeddings(self.rotary_seq_len, head_dim)
+        # 预计算的 RoPE cos/sin 使用 bf16 存储，形状与 q/k 广播匹配，节省内存与带宽。
         self.cos, self.sin = cos, sin
         # Cast the embeddings from fp32 to bf16: optim can tolerate it and it saves memory: both in the model and the activations
         if self.transformer.wte.weight.device.type == "cuda":
@@ -172,7 +180,12 @@ class GPT(nn.Module):
 
     def _init_weights(self, module):
         if isinstance(module, nn.Linear):
-            # https://arxiv.org/pdf/2310.17813
+            # 线性层初始化动机：
+            # - 参考 https://arxiv.org/pdf/2310.17813 的稳定训练建议；
+            # - 使用 std = 1/√fan_in * min(1, √(fan_out/fan_in)) 的正态初始化。
+            #   含义：扩张层（fan_out≥fan_in）std≈1/√fan_in，保持输出方差≈1；
+            #         压缩层（fan_out<fan_in）额外乘 √(fan_out/fan_in)，进一步缩小方差；
+            # - 配合块内的 rms_norm 和残差零化，控制激活尺度与梯度稳定。
             fan_out = module.weight.size(0)
             fan_in = module.weight.size(1)
             std = 1.0 / math.sqrt(fan_in) * min(1.0, math.sqrt(fan_out / fan_in))
@@ -180,6 +193,9 @@ class GPT(nn.Module):
             if module.bias is not None:
                 torch.nn.init.zeros_(module.bias)
         elif isinstance(module, nn.Embedding):
+            # 词嵌入初始化动机：
+            # - 使用标准正态分布（std=1.0）提供足够初始可分辨性；
+            # - 在 CUDA 上随后转换为 bfloat16（见 init_weights），降低显存与带宽占用。
             torch.nn.init.normal_(module.weight, mean=0.0, std=1.0)
 
     # TODO: bump base theta more, e.g. 100K is more common more recently
