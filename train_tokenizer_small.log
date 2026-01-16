@@ -1,0 +1,165 @@
+Reset report and wrote header to /root/autodl-tmp/nanochat_cache/report/header.md
+Downloading 8 shards using 4 workers...
+Target directory: /root/autodl-tmp/nanochat_cache/base_data
+
+Downloading shard_00000.parquet...
+Downloading shard_00001.parquet...
+Downloading shard_00003.parquet...
+Downloading shard_00002.parquet...
+Successfully downloaded shard_00001.parquet
+Downloading shard_00004.parquet...
+Successfully downloaded shard_00002.parquet
+Downloading shard_00005.parquet...
+Successfully downloaded shard_00003.parquet
+Downloading shard_00006.parquet...
+Successfully downloaded shard_00004.parquet
+Downloading shard_00007.parquet...
+Successfully downloaded shard_00000.parquet
+Successfully downloaded shard_00007.parquet
+Successfully downloaded shard_00005.parquet
+Successfully downloaded shard_00006.parquet
+Done! Downloaded: 8/8 shards to /root/autodl-tmp/nanochat_cache/base_data
+max_chars: 2,000,000,000
+doc_cap: 10,000
+vocab_size: 65,536
+2026-01-16 18:23:17,206 - rustbpe - INFO - Processing sequences from iterator (buffer_size: 8192)
+2026-01-16 18:24:11,885 - rustbpe - INFO - Processed 373760 sequences total, 1788540 unique
+2026-01-16 18:24:11,999 - rustbpe - INFO - Starting BPE training: 65271 merges to compute
+2026-01-16 18:24:11,999 - rustbpe - INFO - Computing initial pair counts from 1788540 unique sequences
+2026-01-16 18:24:14,358 - rustbpe - INFO - Building heap with 17546 unique pairs
+2026-01-16 18:24:14,359 - rustbpe - INFO - Starting merge loop
+2026-01-16 18:24:16,778 - rustbpe - INFO - Progress: 1% (653/65271 merges) - Last merge: (32, 568) -> 908 (frequency: 179515)
+2026-01-16 18:24:17,097 - rustbpe - INFO - Progress: 2% (1306/65271 merges) - Last merge: (259, 97) -> 1561 (frequency: 77269)
+2026-01-16 18:24:17,298 - rustbpe - INFO - Progress: 3% (1959/65271 merges) - Last merge: (304, 339) -> 2214 (frequency: 47092)
+2026-01-16 18:24:17,474 - rustbpe - INFO - Progress: 4% (2611/65271 merges) - Last merge: (111, 568) -> 2866 (frequency: 32580)
+2026-01-16 18:24:17,623 - rustbpe - INFO - Progress: 5% (3264/65271 merges) - Last merge: (341, 469) -> 3519 (frequency: 24414)
+2026-01-16 18:24:17,763 - rustbpe - INFO - Progress: 6% (3917/65271 merges) - Last merge: (2551, 297) -> 4172 (frequency: 19122)
+2026-01-16 18:24:17,865 - rustbpe - INFO - Progress: 7% (4569/65271 merges) - Last merge: (436, 1244) -> 4824 (frequency: 15555)
+2026-01-16 18:24:17,981 - rustbpe - INFO - Progress: 8% (5222/65271 merges) - Last merge: (3440, 111) -> 5477 (frequency: 12914)
+2026-01-16 18:24:18,073 - rustbpe - INFO - Progress: 9% (5875/65271 merges) - Last merge: (278, 5650) -> 6130 (frequency: 10921)
+2026-01-16 18:24:18,171 - rustbpe - INFO - Progress: 10% (6528/65271 merges) - Last merge: (84, 3509) -> 6783 (frequency: 9375)
+2026-01-16 18:24:18,231 - rustbpe - INFO - Progress: 11% (7180/65271 merges) - Last merge: (71, 319) -> 7435 (frequency: 8139)
+2026-01-16 18:24:18,291 - rustbpe - INFO - Progress: 12% (7833/65271 merges) - Last merge: (93, 46) -> 8088 (frequency: 7155)
+2026-01-16 18:24:18,340 - rustbpe - INFO - Progress: 13% (8486/65271 merges) - Last merge: (264, 5416) -> 8741 (frequency: 6323)
+2026-01-16 18:24:18,406 - rustbpe - INFO - Progress: 14% (9138/65271 merges) - Last merge: (4965, 1487) -> 9393 (frequency: 5627)
+2026-01-16 18:24:18,458 - rustbpe - INFO - Progress: 15% (9791/65271 merges) - Last merge: (2649, 892) -> 10046 (frequency: 5067)
+2026-01-16 18:24:18,515 - rustbpe - INFO - Progress: 16% (10444/65271 merges) - Last merge: (7036, 121) -> 10699 (frequency: 4581)
+2026-01-16 18:24:18,569 - rustbpe - INFO - Progress: 17% (11097/65271 merges) - Last merge: (8202, 665) -> 11352 (frequency: 4135)
+2026-01-16 18:24:18,611 - rustbpe - INFO - Progress: 18% (11749/65271 merges) - Last merge: (388, 322) -> 12004 (frequency: 3774)
+2026-01-16 18:24:18,654 - rustbpe - INFO - Progress: 19% (12402/65271 merges) - Last merge: (422, 115) -> 12657 (frequency: 3486)
+2026-01-16 18:24:18,689 - rustbpe - INFO - Progress: 20% (13055/65271 merges) - Last merge: (7436, 680) -> 13310 (frequency: 3224)
+2026-01-16 18:24:18,735 - rustbpe - INFO - Progress: 21% (13707/65271 merges) - Last merge: (3557, 265) -> 13962 (frequency: 3000)
+2026-01-16 18:24:18,799 - rustbpe - INFO - Progress: 22% (14360/65271 merges) - Last merge: (1223, 2907) -> 14615 (frequency: 2782)
+2026-01-16 18:24:18,835 - rustbpe - INFO - Progress: 23% (15013/65271 merges) - Last merge: (83, 67) -> 15268 (frequency: 2596)
+2026-01-16 18:24:18,877 - rustbpe - INFO - Progress: 24% (15666/65271 merges) - Last merge: (1037, 1153) -> 15921 (frequency: 2421)
+2026-01-16 18:24:18,922 - rustbpe - INFO - Progress: 25% (16318/65271 merges) - Last merge: (340, 681) -> 16573 (frequency: 2268)
+2026-01-16 18:24:18,981 - rustbpe - INFO - Progress: 26% (16971/65271 merges) - Last merge: (295, 1980) -> 17226 (frequency: 2125)
+2026-01-16 18:24:19,020 - rustbpe - INFO - Progress: 27% (17624/65271 merges) - Last merge: (16547, 4763) -> 17879 (frequency: 2004)
+2026-01-16 18:24:19,065 - rustbpe - INFO - Progress: 28% (18276/65271 merges) - Last merge: (264, 15567) -> 18531 (frequency: 1891)
+2026-01-16 18:24:19,103 - rustbpe - INFO - Progress: 29% (18929/65271 merges) - Last merge: (14831, 2223) -> 19184 (frequency: 1788)
+2026-01-16 18:24:19,144 - rustbpe - INFO - Progress: 30% (19582/65271 merges) - Last merge: (1617, 121) -> 19837 (frequency: 1687)
+2026-01-16 18:24:19,168 - rustbpe - INFO - Progress: 31% (20235/65271 merges) - Last merge: (1529, 342) -> 20490 (frequency: 1599)
+2026-01-16 18:24:19,200 - rustbpe - INFO - Progress: 32% (20887/65271 merges) - Last merge: (98, 5762) -> 21142 (frequency: 1513)
+2026-01-16 18:24:19,228 - rustbpe - INFO - Progress: 33% (21540/65271 merges) - Last merge: (1750, 1632) -> 21795 (frequency: 1436)
+2026-01-16 18:24:19,254 - rustbpe - INFO - Progress: 34% (22193/65271 merges) - Last merge: (647, 269) -> 22448 (frequency: 1364)
+2026-01-16 18:24:19,289 - rustbpe - INFO - Progress: 35% (22845/65271 merges) - Last merge: (275, 587) -> 23100 (frequency: 1297)
+2026-01-16 18:24:19,311 - rustbpe - INFO - Progress: 36% (23498/65271 merges) - Last merge: (1768, 10289) -> 23753 (frequency: 1233)
+2026-01-16 18:24:19,338 - rustbpe - INFO - Progress: 37% (24151/65271 merges) - Last merge: (103, 551) -> 24406 (frequency: 1175)
+2026-01-16 18:24:19,365 - rustbpe - INFO - Progress: 38% (24803/65271 merges) - Last merge: (18428, 380) -> 25058 (frequency: 1121)
+2026-01-16 18:24:19,392 - rustbpe - INFO - Progress: 39% (25456/65271 merges) - Last merge: (1086, 9975) -> 25711 (frequency: 1072)
+2026-01-16 18:24:19,418 - rustbpe - INFO - Progress: 40% (26109/65271 merges) - Last merge: (13645, 367) -> 26364 (frequency: 1027)
+2026-01-16 18:24:19,453 - rustbpe - INFO - Progress: 41% (26762/65271 merges) - Last merge: (6190, 9886) -> 27017 (frequency: 985)
+2026-01-16 18:24:19,476 - rustbpe - INFO - Progress: 42% (27414/65271 merges) - Last merge: (1602, 6054) -> 27669 (frequency: 943)
+2026-01-16 18:24:19,503 - rustbpe - INFO - Progress: 43% (28067/65271 merges) - Last merge: (823, 359) -> 28322 (frequency: 903)
+2026-01-16 18:24:19,534 - rustbpe - INFO - Progress: 44% (28720/65271 merges) - Last merge: (2515, 1194) -> 28975 (frequency: 867)
+2026-01-16 18:24:19,555 - rustbpe - INFO - Progress: 45% (29372/65271 merges) - Last merge: (66, 371) -> 29627 (frequency: 834)
+2026-01-16 18:24:19,576 - rustbpe - INFO - Progress: 46% (30025/65271 merges) - Last merge: (325, 925) -> 30280 (frequency: 802)
+2026-01-16 18:24:19,594 - rustbpe - INFO - Progress: 47% (30678/65271 merges) - Last merge: (1079, 339) -> 30933 (frequency: 773)
+2026-01-16 18:24:19,609 - rustbpe - INFO - Progress: 48% (31331/65271 merges) - Last merge: (2918, 15894) -> 31586 (frequency: 747)
+2026-01-16 18:24:19,629 - rustbpe - INFO - Progress: 49% (31983/65271 merges) - Last merge: (4292, 10683) -> 32238 (frequency: 721)
+2026-01-16 18:24:19,648 - rustbpe - INFO - Progress: 50% (32636/65271 merges) - Last merge: (69, 16225) -> 32891 (frequency: 695)
+2026-01-16 18:24:19,671 - rustbpe - INFO - Progress: 51% (33289/65271 merges) - Last merge: (337, 271) -> 33544 (frequency: 671)
+2026-01-16 18:24:19,689 - rustbpe - INFO - Progress: 52% (33941/65271 merges) - Last merge: (11796, 509) -> 34196 (frequency: 649)
+2026-01-16 18:24:19,705 - rustbpe - INFO - Progress: 53% (34594/65271 merges) - Last merge: (8652, 326) -> 34849 (frequency: 627)
+2026-01-16 18:24:19,721 - rustbpe - INFO - Progress: 54% (35247/65271 merges) - Last merge: (340, 259) -> 35502 (frequency: 606)
+2026-01-16 18:24:19,739 - rustbpe - INFO - Progress: 55% (35900/65271 merges) - Last merge: (25892, 115) -> 36155 (frequency: 588)
+2026-01-16 18:24:19,757 - rustbpe - INFO - Progress: 56% (36552/65271 merges) - Last merge: (283, 3480) -> 36807 (frequency: 569)
+2026-01-16 18:24:19,782 - rustbpe - INFO - Progress: 57% (37205/65271 merges) - Last merge: (18415, 145) -> 37460 (frequency: 552)
+2026-01-16 18:24:19,806 - rustbpe - INFO - Progress: 58% (37858/65271 merges) - Last merge: (818, 274) -> 38113 (frequency: 535)
+2026-01-16 18:24:19,823 - rustbpe - INFO - Progress: 59% (38510/65271 merges) - Last merge: (317, 16928) -> 38765 (frequency: 519)
+2026-01-16 18:24:19,838 - rustbpe - INFO - Progress: 60% (39163/65271 merges) - Last merge: (356, 18021) -> 39418 (frequency: 503)
+2026-01-16 18:24:19,852 - rustbpe - INFO - Progress: 61% (39816/65271 merges) - Last merge: (10715, 469) -> 40071 (frequency: 489)
+2026-01-16 18:24:19,867 - rustbpe - INFO - Progress: 62% (40469/65271 merges) - Last merge: (6256, 2262) -> 40724 (frequency: 475)
+2026-01-16 18:24:19,880 - rustbpe - INFO - Progress: 63% (41121/65271 merges) - Last merge: (2385, 4266) -> 41376 (frequency: 460)
+2026-01-16 18:24:19,894 - rustbpe - INFO - Progress: 64% (41774/65271 merges) - Last merge: (3162, 34983) -> 42029 (frequency: 447)
+2026-01-16 18:24:19,915 - rustbpe - INFO - Progress: 65% (42427/65271 merges) - Last merge: (1731, 285) -> 42682 (frequency: 435)
+2026-01-16 18:24:19,928 - rustbpe - INFO - Progress: 66% (43079/65271 merges) - Last merge: (1546, 35673) -> 43334 (frequency: 423)
+2026-01-16 18:24:19,949 - rustbpe - INFO - Progress: 67% (43732/65271 merges) - Last merge: (314, 1090) -> 43987 (frequency: 411)
+2026-01-16 18:24:19,965 - rustbpe - INFO - Progress: 68% (44385/65271 merges) - Last merge: (1016, 99) -> 44640 (frequency: 400)
+2026-01-16 18:24:19,975 - rustbpe - INFO - Progress: 69% (45037/65271 merges) - Last merge: (15144, 302) -> 45292 (frequency: 390)
+2026-01-16 18:24:19,988 - rustbpe - INFO - Progress: 70% (45690/65271 merges) - Last merge: (707, 32845) -> 45945 (frequency: 380)
+2026-01-16 18:24:20,004 - rustbpe - INFO - Progress: 71% (46343/65271 merges) - Last merge: (342, 315) -> 46598 (frequency: 370)
+2026-01-16 18:24:20,018 - rustbpe - INFO - Progress: 72% (46996/65271 merges) - Last merge: (31558, 130) -> 47251 (frequency: 362)
+2026-01-16 18:24:20,033 - rustbpe - INFO - Progress: 73% (47648/65271 merges) - Last merge: (388, 4478) -> 47903 (frequency: 352)
+2026-01-16 18:24:20,047 - rustbpe - INFO - Progress: 74% (48301/65271 merges) - Last merge: (20505, 289) -> 48556 (frequency: 344)
+2026-01-16 18:24:20,058 - rustbpe - INFO - Progress: 75% (48954/65271 merges) - Last merge: (590, 460) -> 49209 (frequency: 335)
+2026-01-16 18:24:20,070 - rustbpe - INFO - Progress: 76% (49606/65271 merges) - Last merge: (407, 31100) -> 49861 (frequency: 327)
+2026-01-16 18:24:20,083 - rustbpe - INFO - Progress: 77% (50259/65271 merges) - Last merge: (13802, 89) -> 50514 (frequency: 320)
+2026-01-16 18:24:20,100 - rustbpe - INFO - Progress: 78% (50912/65271 merges) - Last merge: (420, 12214) -> 51167 (frequency: 312)
+2026-01-16 18:24:20,112 - rustbpe - INFO - Progress: 79% (51565/65271 merges) - Last merge: (8299, 13053) -> 51820 (frequency: 306)
+2026-01-16 18:24:20,123 - rustbpe - INFO - Progress: 80% (52217/65271 merges) - Last merge: (3551, 3651) -> 52472 (frequency: 299)
+2026-01-16 18:24:20,136 - rustbpe - INFO - Progress: 81% (52870/65271 merges) - Last merge: (49193, 528) -> 53125 (frequency: 293)
+2026-01-16 18:24:20,148 - rustbpe - INFO - Progress: 82% (53523/65271 merges) - Last merge: (1074, 7277) -> 53778 (frequency: 286)
+2026-01-16 18:24:20,159 - rustbpe - INFO - Progress: 83% (54175/65271 merges) - Last merge: (71, 1610) -> 54430 (frequency: 280)
+2026-01-16 18:24:20,171 - rustbpe - INFO - Progress: 84% (54828/65271 merges) - Last merge: (277, 757) -> 55083 (frequency: 274)
+2026-01-16 18:24:20,185 - rustbpe - INFO - Progress: 85% (55481/65271 merges) - Last merge: (20664, 55720) -> 55736 (frequency: 269)
+2026-01-16 18:24:20,195 - rustbpe - INFO - Progress: 86% (56134/65271 merges) - Last merge: (33914, 4479) -> 56389 (frequency: 263)
+2026-01-16 18:24:20,208 - rustbpe - INFO - Progress: 87% (56786/65271 merges) - Last merge: (971, 22532) -> 57041 (frequency: 257)
+2026-01-16 18:24:20,219 - rustbpe - INFO - Progress: 88% (57439/65271 merges) - Last merge: (13993, 4663) -> 57694 (frequency: 252)
+2026-01-16 18:24:20,230 - rustbpe - INFO - Progress: 89% (58092/65271 merges) - Last merge: (4588, 47531) -> 58347 (frequency: 247)
+2026-01-16 18:24:20,241 - rustbpe - INFO - Progress: 90% (58744/65271 merges) - Last merge: (10832, 46926) -> 58999 (frequency: 242)
+2026-01-16 18:24:20,256 - rustbpe - INFO - Progress: 91% (59397/65271 merges) - Last merge: (20613, 596) -> 59652 (frequency: 237)
+2026-01-16 18:24:20,271 - rustbpe - INFO - Progress: 92% (60050/65271 merges) - Last merge: (5209, 2426) -> 60305 (frequency: 232)
+2026-01-16 18:24:20,281 - rustbpe - INFO - Progress: 93% (60703/65271 merges) - Last merge: (114, 518) -> 60958 (frequency: 227)
+2026-01-16 18:24:20,320 - rustbpe - INFO - Progress: 94% (61355/65271 merges) - Last merge: (27173, 37056) -> 61610 (frequency: 223)
+2026-01-16 18:24:20,331 - rustbpe - INFO - Progress: 95% (62008/65271 merges) - Last merge: (560, 9077) -> 62263 (frequency: 218)
+2026-01-16 18:24:20,340 - rustbpe - INFO - Progress: 96% (62661/65271 merges) - Last merge: (9055, 736) -> 62916 (frequency: 214)
+2026-01-16 18:24:20,350 - rustbpe - INFO - Progress: 97% (63313/65271 merges) - Last merge: (41763, 274) -> 63568 (frequency: 210)
+2026-01-16 18:24:20,361 - rustbpe - INFO - Progress: 98% (63966/65271 merges) - Last merge: (10426, 10009) -> 64221 (frequency: 206)
+2026-01-16 18:24:20,372 - rustbpe - INFO - Progress: 99% (64619/65271 merges) - Last merge: (407, 75) -> 64874 (frequency: 202)
+2026-01-16 18:24:20,381 - rustbpe - INFO - Progress: 100% (65271/65271 merges) - Last merge: (26074, 107) -> 65526 (frequency: 199)
+2026-01-16 18:24:20,381 - rustbpe - INFO - Finished training: 65271 merges completed
+Training time: 63.66s
+Saved tokenizer encoding to /root/autodl-tmp/nanochat_cache/tokenizer/tokenizer.pkl
+Saved token_bytes to /root/autodl-tmp/nanochat_cache/tokenizer/token_bytes.pt
+
+Vocab sizes:
+GPT-2: 50257
+GPT-4: 100277
+Ours: 65536
+
+Comparison with GPT-2:
+===============================================================================================
+Text Type  Bytes    GPT-2           Ours            Relative     Better    
+                    Tokens  Ratio   Tokens  Ratio   Diff %      
+-----------------------------------------------------------------------------------------------
+news       1819     404     4.50    375     4.85       +7.2%     Ours      
+korean     893      745     1.20    712     1.25       +4.4%     Ours      
+code       1259     576     2.19    492     2.56      +14.6%     Ours      
+math       1834     936     1.96    966     1.90       -3.2%     GPT-2     
+science    1112     260     4.28    228     4.88      +12.3%     Ours      
+fwe-train  4208518  900364  4.67    856883  4.91       +4.8%     Ours      
+fwe-val    4991242  1075364 4.64    1027241 4.86       +4.5%     Ours      
+
+Comparison with GPT-4:
+===============================================================================================
+Text Type  Bytes    GPT-4           Ours            Relative     Better    
+                    Tokens  Ratio   Tokens  Ratio   Diff %      
+-----------------------------------------------------------------------------------------------
+news       1819     387     4.70    375     4.85       +3.1%     Ours      
+korean     893      364     2.45    712     1.25      -95.6%     GPT-4     
+code       1259     309     4.07    492     2.56      -59.2%     GPT-4     
+math       1834     832     2.20    966     1.90      -16.1%     GPT-4     
+science    1112     249     4.47    228     4.88       +8.4%     Ours      
+fwe-train  4208518  874799  4.81    856883  4.91       +2.0%     Ours      
+fwe-val    4991242  1048837 4.76    1027241 4.86       +2.1%     Ours 
